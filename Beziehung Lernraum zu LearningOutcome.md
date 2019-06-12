@@ -1,4 +1,4 @@
-# Beziehung Lernraum - Learning Outcomes
+# Beziehung Lernraum zu Learning Outcomes
 Zwischen einem Lernraum und einem Learning Outcome besteht eine 1 <-> 0..1 Beziehung. Einem Lernraum wird also maximal ein Learning Outcome zugeordnet. Um diese Beziehung in der REST-Schnittstelle abzubilden, ergeben sich zwei Möglichkeiten, um dies zu implementieren.
 
 ## Learning Outcome als eigenes Aggregat
